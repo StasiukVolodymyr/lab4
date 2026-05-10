@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Місцева бібліотека</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Місцева бібліотека</h1>
+        <p>Додаткове вебзастосування на Node.js та Express</p>
+
+        <nav class="main-nav">
+            <a href="/">Список завдань</a>
+            <a href="/library">Місцева бібліотека</a>
+            <a href="/api/books" target="_blank">API книг</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Про бібліотеку</h2>
+            <p>
+                Це простий сайт місцевої бібліотеки, створений за допомогою
+                Node.js, Express, HTML, CSS та JavaScript. Дані про книги
+                зберігаються у файлі <code>data/books.json</code> і передаються
+                на сторінку через API-маршрут <code>/api/books</code>.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Каталог книг</h2>
+
+            <div class="form-row">
+                <input 
+                    type="text" 
+                    id="bookSearchInput" 
+                    placeholder="Пошук за назвою, автором або жанром"
+                >
+                <button id="showAllBooksBtn">Показати всі</button>
+            </div>
+
+            <div id="booksContainer" class="books-grid"></div>
+
+            <p id="booksEmptyMessage" class="empty">
+                Книги не знайдено.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Що демонструє ця сторінка</h2>
+
+            <ul>
+                <li>Створення додаткової сторінки у Express-проєкті.</li>
+                <li>Використання маршруту <code>/library</code>.</li>
+                <li>Отримання даних з API <code>/api/books</code>.</li>
+                <li>Читання JSON-файлу на сервері через Node.js.</li>
+                <li>Динамічне виведення книг за допомогою JavaScript.</li>
+                <li>Пошук книг на клієнтській стороні.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Володимир Стасюк. Сайт місцевої бібліотеки.</p>
+    </footer>
+
+    <script src="library.js"></script>
+</body>
+</html>

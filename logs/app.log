@@ -1,0 +1,36 @@
+[2026-05-10T19:08:26.296Z] GET /api/tasks
+[2026-05-10T19:08:27.368Z] GET /api/tasks
+[2026-05-10T19:08:29.876Z] POST /api/tasks - added task: dssd
+[2026-05-10T19:08:29.883Z] GET /api/tasks
+[2026-05-10T19:08:31.462Z] DELETE /api/tasks/1778440109875 - deleted task
+[2026-05-10T19:08:31.472Z] GET /api/tasks
+[2026-05-10T19:08:49.821Z] POST /api/tasks - added task: dfdfdf
+[2026-05-10T19:08:49.830Z] GET /api/tasks
+[2026-05-10T19:08:51.199Z] PUT /api/tasks/1778440129819 - updated task
+[2026-05-10T19:08:51.209Z] GET /api/tasks
+[2026-05-10T19:11:02.360Z] POST /api/tasks - added task: вавав
+[2026-05-10T19:11:02.366Z] GET /api/tasks
+[2026-05-10T19:11:05.554Z] POST /api/tasks - added task: івів
+[2026-05-10T19:11:05.562Z] GET /api/tasks
+[2026-05-10T19:11:06.451Z] DELETE /api/tasks/1778440265553 - deleted task
+[2026-05-10T19:11:06.463Z] GET /api/tasks
+[2026-05-10T19:11:06.817Z] DELETE /api/tasks/1778440262359 - deleted task
+[2026-05-10T19:11:06.829Z] GET /api/tasks
+[2026-05-10T19:11:07.167Z] DELETE /api/tasks/1778440129819 - deleted task
+[2026-05-10T19:11:07.179Z] GET /api/tasks
+[2026-05-10T19:11:08.553Z] POST /api/tasks - added task: івівів
+[2026-05-10T19:11:08.562Z] GET /api/tasks
+[2026-05-10T19:19:29.213Z] GET /library
+[2026-05-10T19:19:29.257Z] GET /api/books
+[2026-05-10T19:19:33.614Z] POST /api/tasks - added task: dfdfdf
+[2026-05-10T19:19:33.619Z] GET /api/tasks
+[2026-05-10T19:19:37.831Z] POST /api/tasks - added task: sdsdsd
+[2026-05-10T19:19:37.839Z] GET /api/tasks
+[2026-05-10T19:19:39.823Z] DELETE /api/tasks/1778440268552 - deleted task
+[2026-05-10T19:19:39.831Z] GET /api/tasks
+[2026-05-10T19:19:40.038Z] DELETE /api/tasks/1778440773613 - deleted task
+[2026-05-10T19:19:40.049Z] GET /api/tasks
+[2026-05-10T19:19:40.286Z] DELETE /api/tasks/1778440777830 - deleted task
+[2026-05-10T19:19:40.299Z] GET /api/tasks
+[2026-05-10T19:20:12.301Z] GET /library
+[2026-05-10T19:20:12.341Z] GET /api/books

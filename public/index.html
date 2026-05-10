@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Node.js Express — Список завдань</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Node.js Express: Список завдань</h1>
+        <p>Лабораторна робота з Node.js, Express, файловою системою, Git та GitHub</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Додати завдання</h2>
+
+            <div class="form-row">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="Наприклад: вивчити Express"
+                >
+                <button id="addTaskBtn">Додати</button>
+            </div>
+
+            <p class="hint">
+                Дані зберігаються на сервері у файлі <code>data/tasks.json</code>.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Список завдань</h2>
+
+            <ul id="taskList" class="task-list"></ul>
+
+            <p id="emptyMessage" class="empty">
+                Завдань поки немає.
+            </p>
+        </section>
+        <section class="card">
+    <h2>Додаткове завдання</h2>
+
+    <p>
+        У межах додаткового завдання створено вебсайт місцевої бібліотеки
+        з використанням Node.js та Express.
+    </p>
+
+    <a class="link-button" href="/library">
+        Перейти до сайту місцевої бібліотеки
+    </a>
+</section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
